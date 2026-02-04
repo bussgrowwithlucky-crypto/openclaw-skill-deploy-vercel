@@ -1,0 +1,9 @@
+{
+  "name": "deploy-vercel",
+  "version": "1.0.0",
+  "description": "Deploy skills to Vercel with one command",
+  "settings": {
+    "enabled": true,
+    "debug": false
+  }
+}
